@@ -1,0 +1,56 @@
+title: "Data Lake Foundation -- Delivery Roadmap"
+subtitle: "Phase 1: April -- June 2026"
+output: "../../output/roadmap.png"
+width: 16.0
+height: 9.0
+
+elements:
+  - type: title_bar
+    title: "Data Lake Foundation -- Delivery Roadmap"
+    subtitle: "Phase 1: April -- June 2026"
+
+  - type: columns
+    columns:
+      - header: "Phase 1"
+        color: teal
+        name: "Foundation"
+        duration: "Weeks 1-4"
+        tag: {text: "IN PROGRESS", color: teal}
+        cards:
+          - {id: "M1", text: "Azure Data Lake Gen2 provisioned"}
+          - {id: "M2", text: "MRI SQL extracts running"}
+          - {id: "M3", text: "VTS & Rabbet connectors live"}
+          - {id: "M4", text: "Bronze layer schema finalised"}
+
+      - header: "Phase 2"
+        color: blue
+        name: "Integration"
+        duration: "Weeks 5-8"
+        tag: {text: "PLANNED", color: midgray}
+        cards:
+          - {id: "M5", text: "Silver transforms deployed"}
+          - {id: "M6", text: "Dataverse sync operational"}
+          - {id: "M7", text: "Property crosswalk validated"}
+          - {id: "M8", text: "Data quality dashboards live"}
+
+      - header: "Phase 3"
+        color: purple
+        name: "Analytics"
+        duration: "Weeks 9-12"
+        tag: {text: "PLANNED", color: midgray}
+        cards:
+          - {id: "M9",  text: "Gold semantic layer complete"}
+          - {id: "M10", text: "Power BI dataset certified"}
+          - {id: "M11", text: "Executive dashboard delivered"}
+          - {id: "M12", text: "Handoff & documentation done"}
+
+  - type: legend
+    y: 1.30
+    items:
+      - {color: teal,   label: "Phase 1 -- Foundation"}
+      - {color: blue,   label: "Phase 2 -- Integration"}
+      - {color: purple, label: "Phase 3 -- Analytics"}
+
+  - type: footer
+    lines:
+      - {text: "Highspring Digital  |  Healthcare Realty Trust  |  Confidential", color: midgray}
